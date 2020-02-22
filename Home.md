@@ -34,6 +34,8 @@ Comparing the strace outputs of both `auomsctl tap` and `auomscollect` show *sim
 
 After dumping the ASCII content of the messages the logs appear to be replicated on the multicast socket (3) from the unicast (6) one
 
+Also by accident I started two instances of the multicast receiver and they did starve each other. We should probably pick a higher multicast group identifier to ensure we don't clash with another tool (i.e auditbeats) 
+
 ### auomscollect ###
 
 ```
