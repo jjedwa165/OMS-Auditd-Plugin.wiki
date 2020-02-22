@@ -2,7 +2,7 @@ Tested usiing auomsctl binary and gdb server runnig on Azure Ubuntu 18.04 VM (ke
 
 ```gdbserver localhost:1234 ./auomsctl tap```
 
-Was able to see messages being collected from auomscollect -n at the same time as auomctl
+Was able to see messages being collected from `auomscollect` at the same time as `auomsctl tap`
 
 Example:
 
@@ -15,7 +15,6 @@ Netlink: starting
 type=SYSCALL audit(1582391416.337:1582473): arch=c000003e syscall=59 success=yes exit=0 a0=7f8eefe29008 a1=7f8ee8bd1cb8 a2=7f8ef62a0f00 a3=8 items=2 ppid=52086 pid=100733 auid=4294967295 uid=998 gid=999 euid=998 suid=998 fsuid=998 egid=999 sgid=999 fsgid=999 tty=(none) ses=4294967295 comm="pgrep" exe="/usr/bin/pgrep" key="auoms"
 type=EXECVE audit(1582391416.337:1582473): argc=4 a0="pgrep" a1="-U" a2="omsagent" a3="omiagent"
 type=CWD audit(1582391416.337:1582473): cwd="/"
-
 ```
 
 Concurrent with:
